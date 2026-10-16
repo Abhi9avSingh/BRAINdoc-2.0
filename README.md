@@ -441,7 +441,7 @@ Depending on the file type:
 PDF  → Text
 DOCX → Text
 Image → OCR + Visual Features
-Video → Metadata + Future multimodal processing
+<!-- Video → Metadata + Future multimodal processing -->
 ```
 
 ### 4. Create searchable representations
@@ -477,14 +477,14 @@ Brain-Doc is currently under active development.
 
 ## Phase 1 — Local Foundation
 
-* [ ] Windows desktop application
-* [ ] Electron integration
-* [ ] React frontend
+* [*] Windows desktop application
+* [*] Electron integration
+* [*] React frontend
 * [ ] Local Node.js backend
-* [ ] Folder selection
-* [ ] File discovery
-* [ ] File metadata indexing
-* [ ] SQLite integration
+* [*] Folder selection
+* [*] File discovery
+* [*] File metadata indexing
+* [*] SQLite integration
 
 ## Phase 2 — Document Processing
 
