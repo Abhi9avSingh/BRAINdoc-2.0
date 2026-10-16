@@ -490,7 +490,7 @@ Brain-Doc is currently under active development.
 
 * [ ] PDF text extraction
 * [ ] DOCX text extraction
-* [ ] TXT processing
+* [*] TXT processing
 * [ ] Document chunking
 * [ ] Local content indexing
 
