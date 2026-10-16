@@ -20,12 +20,22 @@ function initDatabase() {
     modified_at TEXT NOT NULL,
     indexed_at TEXT NOT NULL
   )`)
+  
+  db.exec(`
+    CREATE TABLE IF NOT EXISTS indexed_folders (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      path TEXT NOT NULL UNIQUE,
+      added_at TEXT NOT NULL,
+      status TEXT NOT NULL DEFAULT 'pending'
+    )
+  `)
+
 }
 
 function createWindow() {
   mainWindow = new BrowserWindow({
     width: 1180, height: 780, minWidth: 800, minHeight: 600,
-    backgroundColor: '#0b1020',
+    backgroundColor: '#100d2d',
     webPreferences: { preload: join(__dirname, '../preload/index.cjs'), contextIsolation: true, nodeIntegration: false, sandbox: true }
   })
   if (process.env.ELECTRON_RENDERER_URL) void mainWindow.loadURL(process.env.ELECTRON_RENDERER_URL)
